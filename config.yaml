@@ -1,0 +1,11 @@
+# 配置文件
+api:
+  host: "127.0.0.1"
+  port: 8000
+
+directories:
+  sound: "D:\\sound"
+  output: "output"
+
+files:
+  transcription_template: "transcription_template.md"
